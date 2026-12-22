@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect Security Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 35px auto; padding: 0 18px; background: #f4f6f8; }
+    section { background: white; padding: 20px; margin: 18px 0; border-radius: 8px; }
+    input, button { display: block; width: 100%; box-sizing: border-box; padding: 10px; margin: 10px 0; }
+    button { background: #234f8c; color: white; border: 0; cursor: pointer; }
+    h1 { color: #234f8c; }
+    small { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>CampusConnect Security Demo</h1>
+
+  <section>
+    <h2>Secure Student Login</h2>
+    <form action="/login" method="POST">
+      <input name="username" placeholder="Username" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button type="submit">Secure Login</button>
+    </form>
+    <small>Demo account: student1 / campus123</small>
+  </section>
+
+  <section>
+    <h2>Insecure Login (Comparison Only)</h2>
+    <form action="/login-insecure" method="POST">
+      <input name="username" placeholder="Username" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button type="submit">Test Insecure Login</button>
+    </form>
+    <small>Local demonstration only. Do not use this route in a real application.</small>
+  </section>
+
+  <section>
+    <h2>Upload Profile Picture</h2>
+    <form action="/upload-profile" method="POST" enctype="multipart/form-data">
+      <input type="file" name="profilePicture" accept=".jpg,.jpeg,.png" required>
+      <button type="submit">Upload Picture</button>
+    </form>
+    <small>Allowed formats: JPG and PNG. Maximum size: 2 MB.</small>
+  </section>
+</body>
+</html>

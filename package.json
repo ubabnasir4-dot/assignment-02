@@ -1,0 +1,17 @@
+{
+  "name": "campusconnect-security-assignment",
+  "version": "1.0.0",
+  "description": "Local Express.js demo for SQL injection prevention and secure profile-picture uploads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "11.5.0",
+    "express": "4.21.2",
+    "express-rate-limit": "7.5.0",
+    "file-type": "16.5.4",
+    "helmet": "8.0.0",
+    "multer": "1.4.5-lts.1"
+  }
+}
